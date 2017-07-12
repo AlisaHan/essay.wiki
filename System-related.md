@@ -33,7 +33,7 @@ http://www.cnblogs.com/diyingyun/archive/2012/01/03/2311327.html
 
 ### GOT PLT
 
-https://www.zhihu.com/question/21249496/answer/71226275
+http://blog.csdn.net/linyt/article/details/51635768
 http://blog.sina.com.cn/s/blog_54f82cc201011oqy.html
 http://blog.csdn.net/wangbaochu/article/details/41653571
 http://blog.csdn.net/qq_18661257/article/details/54694748
