@@ -49,3 +49,6 @@ http://www.cnblogs.com/xingyun/archive/2011/12/10/2283149.html
 ### socket
 
 ### Difference between mutex and semaphore.
+
+### TLB
+http://blog.csdn.net/omnispace/article/details/61415935
