@@ -18,4 +18,5 @@ https://colfaxresearch.com/knl-mcdram/
 
 https://en.wikipedia.org/wiki/High_Bandwidth_Memory
 
-
+How to check the DDR information?
+dmidecode -t memory     (root)
