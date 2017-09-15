@@ -20,3 +20,8 @@ https://en.wikipedia.org/wiki/High_Bandwidth_Memory
 
 How to check the DDR information?
 dmidecode -t memory     (root)
+
+### NUMA node
+
+https://en.wikipedia.org/wiki/Non-uniform_memory_access
+
